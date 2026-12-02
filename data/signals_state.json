@@ -1,5 +1,5 @@
 {
- "updated_bjt": "2026-12-01 20:00",
+ "updated_bjt": "2026-12-02 19:13",
  "signals": {
   "S1": {
    "status": "hold",
@@ -134,11 +134,11 @@
    ],
    "label": "维持",
    "next_event": {
-    "ticker": "OKTA",
-    "date": "2026-12-01",
-    "days": 0,
+    "ticker": "SAIL",
+    "date": "2026-12-08",
+    "days": 6,
     "status": "已确认",
-    "timing": "盘后",
+    "timing": "盘前",
     "period": "",
     "src": "cal"
    },
@@ -167,15 +167,7 @@
    "reading": "未披露绝对值（最新一期 FY27Q3）",
    "reason": "只给相对增速",
    "label": "维持",
-   "next_event": {
-    "ticker": "CRWD",
-    "date": "2026-12-01",
-    "days": 0,
-    "status": "已确认",
-    "timing": "盘后",
-    "period": "",
-    "src": "cal"
-   },
+   "next_event": null,
    "since": "2026-09-26"
   },
   "S7": {

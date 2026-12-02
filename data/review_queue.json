@@ -319,6 +319,54 @@
     "参照公司：记录收入 / ARR 与 AI 相关表述"
    ],
    "created": "2026-11-24 08:16"
+  },
+  {
+   "id": "OKTA-FY27Q3",
+   "ticker": "OKTA",
+   "period": "FY27Q3",
+   "filed": "2026-12-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+   "raw_path": "raw/OKTA/FY27Q3_2026-12-01.txt",
+   "signals": [
+    "S4"
+   ],
+   "auto_metrics": {
+    "revenue": {
+     "value": 834.0,
+     "unit": "USD_M",
+     "qualifier": null
+    },
+    "revenue_yoy": {
+     "value": 12.0,
+     "unit": "pct",
+     "qualifier": null
+    },
+    "subscription_rev": {
+     "value": 819.0,
+     "unit": "USD_M",
+     "qualifier": null
+    },
+    "subscription_yoy": {
+     "value": 13.0,
+     "unit": "pct",
+     "qualifier": null
+    },
+    "crpo": {
+     "value": 2671.0,
+     "unit": "USD_M",
+     "qualifier": null
+    },
+    "crpo_yoy": {
+     "value": 15.0,
+     "unit": "pct",
+     "qualifier": null
+    }
+   },
+   "keyword_hits": [],
+   "todo": [
+    "S4 身份层计价迁移：Okta：计价是否出现按 agent / 按用量 / 消耗额度；SailPoint：AI 驱动 ARR 金额与占比"
+   ],
+   "created": "2026-12-02 19:13"
   }
  ],
  "done": []

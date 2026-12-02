@@ -136,5 +136,22 @@
   "created": "2026-11-24 08:16",
   "sent": true,
   "sent_at": "2026-11-24 08:16"
+ },
+ {
+  "id": "earnings-OKTA-FY27Q3",
+  "type": "earnings",
+  "ticker": "OKTA",
+  "period": "FY27Q3",
+  "title": "OKTA FY27Q3 财报入库",
+  "lines": [
+   "收入同比 +12%；cRPO 同比 +15%"
+  ],
+  "signals": [
+   "S4"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+  "created": "2026-12-02 19:13",
+  "sent": true,
+  "sent_at": "2026-12-02 19:13"
  }
 ]

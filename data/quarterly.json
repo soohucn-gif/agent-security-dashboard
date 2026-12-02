@@ -5055,6 +5055,64 @@
    "accession": "0001660134-24-000019",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013424000019/okta-01312024_ex991.htm",
    "form": "8-K"
+  },
+  "FY27Q3": {
+   "metrics": {
+    "revenue": {
+     "value": 834.0,
+     "unit": "USD_M",
+     "quote": "•Revenue: Total revenue was $834 million, an increase of 12% year-over-year. Subscription revenue was $819 million, an increase of 13% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+     "updated": "2026-12-02"
+    },
+    "revenue_yoy": {
+     "value": 12.0,
+     "unit": "pct",
+     "quote": "•Revenue: Total revenue was $834 million, an increase of 12% year-over-year. Subscription revenue was $819 million, an increase of 13% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+     "updated": "2026-12-02"
+    },
+    "subscription_rev": {
+     "value": 819.0,
+     "unit": "USD_M",
+     "quote": "•Revenue: Total revenue was $834 million, an increase of 12% year-over-year. Subscription revenue was $819 million, an increase of 13% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+     "updated": "2026-12-02"
+    },
+    "subscription_yoy": {
+     "value": 13.0,
+     "unit": "pct",
+     "quote": "•Revenue: Total revenue was $834 million, an increase of 12% year-over-year. Subscription revenue was $819 million, an increase of 13% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+     "updated": "2026-12-02"
+    },
+    "crpo": {
+     "value": 2671.0,
+     "unit": "USD_M",
+     "quote": "•RPO: RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year. cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+     "updated": "2026-12-02"
+    },
+    "crpo_yoy": {
+     "value": 15.0,
+     "unit": "pct",
+     "quote": "•RPO: RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year. cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+     "updated": "2026-12-02"
+    }
+   },
+   "notes": [],
+   "period_end": "2026-10-31",
+   "filed": "2026-12-01",
+   "accession": "0001660134-26-000086",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+   "form": "8-K"
   }
  },
  "SAIL": {
@@ -5880,7 +5938,7 @@
   }
  },
  "_meta": {
-  "updated_bjt": "2026-12-01 20:00",
+  "updated_bjt": "2026-12-02 19:13",
   "note": "method：auto=新闻稿正则，routine=云端分析员，manual=人工核对；call=true 为电话会口径（第三方转录）"
  }
 }

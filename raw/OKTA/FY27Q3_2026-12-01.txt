@@ -1,0 +1,298 @@
+EX-99.1
+2
+okta-10312026_ex991.htm
+EX-99.1
+Document
+Exhibit 99.1
+Okta Announces Third Quarter Fiscal Year 2027 Financial Results
+•Q3 revenue grew 12% and subscription revenue grew 13% year-over-year
+•Remaining performance obligations (RPO) grew 17% year-over-year; current remaining performance obligations (cRPO) grew 15% year-over-year
+•Operating cash flow of $230 million and free cash flow of $225 million
+SAN FRANCISCO – December 1, 2026 – Okta, Inc. (Nasdaq: OKTA), the leading independent identity provider, today announced financial results for its third quarter ended October 31, 2026.
+"Every layer of the IT stack is becoming agentic, and no single vendor can secure it alone," said Todd McKinnon, Chief Executive Officer and Co-founder of Okta. "Okta's unified identity platform provides the independent and neutral foundation our customers need to build a secure agentic enterprise. By helping organizations make every identity—from humans to AI agents—discoverable and governable, and championing shared architectures and open standards across the industry, we are empowering our customers to unlock this massive new opportunity."
+"Okta's third quarter results were once again highlighted by accelerating cRPO growth and strong profitability and cash flow," said Brett Tighe, Chief Financial Officer of Okta. "Top-line momentum was driven by broad-based strength across large enterprises, core business, and new products. Total RPO surpassed $5 billion, a testament to the partnerships we've built with our customers who trust Okta with their most critical identity security needs."
+Third Quarter Fiscal 2027 Financial Highlights:
+•Revenue: Total revenue was $834 million, an increase of 12% year-over-year. Subscription revenue was $819 million, an increase of 13% year-over-year.
+•RPO: RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year. cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026.
+•GAAP Operating Income: GAAP operating income was $103 million, or 12% of total revenue, compared to GAAP operating income of $23 million, or 3% of total revenue, in the third quarter of fiscal 2026.
+•Non-GAAP Operating Income: Non-GAAP operating income was $223 million, or 27% of total revenue, compared to a non-GAAP operating income of $178 million, or 24% of total revenue, in the third quarter of fiscal 2026.
+•GAAP Net Income: GAAP net income was $121 million, compared to GAAP net income of $43 million in the third quarter of fiscal 2026. GAAP basic and diluted net income per share were $0.69 and $0.67, respectively, compared to a GAAP basic and diluted net income per share of $0.24 in the third quarter of fiscal 2026.
+•Non-GAAP Net Income: Non-GAAP net income was $191 million, compared to non-GAAP net income of $152 million in the third quarter of fiscal 2026. Non-GAAP diluted net income per share was $1.04, compared to non-GAAP diluted net income per share of $0.82 in the third quarter of fiscal 2026.
+•Cash Flow: Net cash provided by operations was $230 million, or 28% of total revenue, compared to net cash provided by operations of $218 million, or 29% of total revenue, in the third quarter of fiscal 2026. Free cash flow was $225 million, or 27% of total revenue, compared to $211 million, or 28% of total revenue, in the third quarter of fiscal 2026.
+•Cash, cash equivalents and short-term investments were $2.251 billion at October 31, 2026.
+1
+The section titled "Non-GAAP Financial Measures" below contains a description of the non-GAAP financial measures, and reconciliations between GAAP and non-GAAP information are contained in the tables below.
+Financial Outlook:
+For Q4 and FY27 we continue to take a prudent approach to forward guidance.
+For the fourth quarter of fiscal 2027, the Company expects:
+•Total revenue of $837 million to $841 million, representing a growth rate of 10% to 11% year-over-year;
+•Current RPO of $2.818 billion to $2.828 billion, representing a growth rate of 12% to 13% year-over-year;
+•Non-GAAP operating income of $206 million to $210 million, which yields a non-GAAP operating margin of 24% to 25%;
+•Non-GAAP diluted net income per share of $0.97 to $0.99, assuming diluted weighted-average shares outstanding of approximately 184 million and a non-GAAP tax rate of 21%; and
+•Non-GAAP free cash flow of $238 million to $248 million, yielding a free cash flow margin of 28% to 30%.
+For the full year fiscal 2027, the Company now expects:
+•Total revenue of $3.241 billion to $3.245 billion, representing a growth rate of 11% year-over-year;
+◦Reflected in the revenue guidance is an approximately one percentage point impact to total revenue growth resulting from our decision to accelerate the shift of professional services business to our partners. This change is expected to create a headwind to professional services revenue.
+•Non-GAAP operating income of $846 million to $850 million, which yields a non-GAAP operating margin of 26%;
+•Non-GAAP diluted net income per share of $3.98 to $4.00, assuming diluted weighted-average shares outstanding of approximately 184 million and a non-GAAP tax rate of 21%; and
+•Non-GAAP free cash flow of $960 million to $970 million, which yields a free cash flow margin of 30%.
+◦Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash.
+These statements are forward-looking and actual results may differ materially. Refer to the "Forward-Looking Statements" safe harbor below for information on the factors that could cause our actual results to differ materially from these forward-looking statements.
+Okta has not reconciled its forward-looking non-GAAP financial measures to their most directly comparable GAAP measures because certain items are out of Okta's control or cannot be reasonably predicted. Accordingly, reconciliations for forward-looking non-GAAP financial measures are not available without unreasonable effort.
+2
+Webcast Information:
+Okta will host a live video webcast at 2:00 p.m. Pacific Time on December 1, 2026 to discuss the results and outlook. The prepared commentary, earnings presentation and the news release with the financial results will be accessible from the Company's website at investor.okta.com prior to the webcast. The live video webcast will be accessible from the Okta investor relations website at investor.okta.com. A replay will be available on the Okta investor relations website following the completion of the event.
+Supplemental Financial and Other Information:
+Supplemental financial and other information can be accessed through the Company's investor relations website at investor.okta.com. Okta uses its investor.okta.com website and okta.com/blog websites (including the Security Blog, Okta Developer Blog and Auth0 Developer Blog) as a means of disclosing material non-public information, announcing upcoming investor conferences and for complying with its disclosure obligations under Regulation FD. Accordingly, you should monitor our investor relations and okta.com/blog websites in addition to following our press releases, SEC filings and public conference calls and webcasts.
+Non-GAAP Financial Measures:
+This press release and the accompanying tables contain the following non-GAAP financial measures: non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income, non-GAAP net margin, non-GAAP diluted net income per share, non-GAAP tax rate, free cash flow and free cash flow margin. Certain of these non-GAAP financial measures exclude stock-based compensation, non-cash charitable contributions, amortization of acquired intangibles, acquisition and integration-related expenses, restructuring costs related to severance and termination benefits and lease impairments in connection with the closing of certain leased facilities, certain non-ordinary course legal settlements and related expenses, amortization of debt issuance costs and gain on early extinguishment of debt. Acquisition and integration-related expenses include transaction costs and other non-recurring incremental costs incurred through the one-year anniversary of the transaction close.
+Stock-based compensation is non-cash in nature and is generally fixed at the time the stock-based instrument is granted and amortized over a period of several years. Although stock-based compensation is an important aspect of the compensation of our employees and executives, the expense for the fair value of the stock-based instruments we use may bear little resemblance to the actual value realized upon the vesting or future exercise of the related stock-based awards. We believe excluding stock-based compensation provides meaningful supplemental information regarding the long-term performance of our core business and facilitates comparison of our results to those of peer companies.
+We also exclude non-cash charitable contributions, amortization of acquired intangibles, acquisition and integration-related expenses, restructuring costs related to severance and termination benefits and lease impairments in connection with the closing of certain leased facilities, certain non-ordinary course legal settlements and related expenses, amortization of debt issuance costs and gain on early extinguishment of debt from the applicable non-GAAP financial measures because these adjustments are considered by management to be outside of our core operating results.
+3
+In addition to these exclusions, we subtract an assumed provision for income taxes to calculate non-GAAP net income. Effective February 1, 2026, the beginning of our first quarter of fiscal 2027, we are using a fixed long-term projected non-GAAP tax rate of 21% in our computation of the non-GAAP income tax provision. Through fiscal 2026 we used a tax rate of 26%. The non-GAAP tax rate is subject to change for a variety of reasons, including changes in tax laws and regulations, significant changes in our geographic earnings mix, or other changes to our strategy or business operations. We will periodically reevaluate the projected long-term tax rate, as necessary, for significant events based on our ongoing analysis of relevant tax law changes, material changes in the forecasted geographic earnings mix, and any significant acquisitions.
+We define free cash flow, a non-GAAP financial measure, as net cash provided by operating activities, less cash used for purchases of property and equipment, net of sales proceeds, and capitalized software. Free cash flow margin is calculated as free cash flow divided by total revenue. We use free cash flow as a measure of financial progress in our business, as it balances operating results, cash management, and capital efficiency. We believe information regarding free cash flow provides investors and others with an important perspective on the cash available to make strategic acquisitions and investments, to fund ongoing operations, and to fund other capital expenditures. Free cash flow can be volatile and is sensitive to many factors, including changes in working capital and timing of capital expenditures. Working capital at any specific point in time is subject to many variables, including seasonality, the discretionary timing of expense payments, discounts offered by vendors, vendor payment terms, and fluctuations in foreign exchange rates.
+We periodically reassess the components of our non-GAAP adjustments for changes in how we evaluate our performance and changes in how we make financial and operational decisions, and consider the use of these measures by our competitors and peers to ensure the adjustments remain relevant and meaningful.
+Okta believes that non-GAAP financial information, when taken collectively with GAAP financial measures, may be helpful to investors because it provides consistency and comparability with past financial performance and assists in comparisons with other companies, some of which use similar non-GAAP financial information to supplement their GAAP results. The non-GAAP financial information is presented for supplemental informational purposes only, and should not be considered a substitute for financial information presented in accordance with GAAP, and may be different from similarly-titled non-GAAP measures used by other companies.
+The principal limitation of these non-GAAP financial measures is that they exclude significant expenses that are required by GAAP to be recorded in the Company's financial statements. In addition, they are subject to inherent limitations as they reflect the exercise of judgment by the Company's management about which expenses are excluded or included in determining these non-GAAP financial measures. A reconciliation is provided below for each non-GAAP financial measure to the most directly comparable financial measure stated in accordance with GAAP.
+Okta encourages investors to review the related GAAP financial measures and the reconciliation of these non-GAAP financial measures to their most directly comparable GAAP financial measures, which it includes in press releases announcing quarterly financial results, including this press release, and not to rely on any single financial measure to evaluate the Company's business.
+4
+Forward-Looking Statements: This press release contains "forward-looking statements" within the meaning of the "safe harbor" provisions of the Private Securities Litigation Reform Act of 1995, including but not limited to, statements regarding our financial outlook, business strategy and plans, market trends, opportunities and positioning. These forward-looking statements are based on current expectations, estimates, forecasts and projections. Words such as "expect," "anticipate," "should," "believe," "hope," "target," "project," "goals," "estimate," "potential," "predict," "may," "will," "might," "could," "intend," "shall" and variations of these terms and similar expressions are intended to identify these forward-looking statements, although not all forward-looking statements contain these identifying words. Forward-looking statements are subject to a number of risks and uncertainties, many of which involve factors or circumstances that are beyond our control. For example, adverse macroeconomic conditions could reduce demand for our solutions; we and our third-party service providers could experience additional cybersecurity incidents; we may be unable to manage or sustain our revenue growth and profitability; we may fail to keep pace with technological change; our financial resources may be insufficient to effectively compete in our market; we may be unable to attract new customers, or retain or sell additional solutions to existing customers; we may fail to maintain strategic partnerships to promote or enhance our solutions; we may experience challenges expanding our existing marketing and sales capabilities, including further specializing our go-to-market organization; our customer growth could further decelerate; interruptions or performance problems could adversely impact our technology; and we and our third-party service providers could fail to fully comply with applicable privacy and security requirements. Further information on potential factors that could affect our financial results is included in our most recent Annual Report on Form 10-K and our other filings with the Securities and Exchange Commission. The forward-looking statements included in this press release represent our views only as of the date of this press release and we assume no obligation and do not intend to update these forward-looking statements.
+About Okta
+Okta, Inc. is The World's Identity Company™. We secure AI, machine, and human identity so everyone is free to safely use any technology. Our workforce and customer solutions empower businesses and developers to protect their AI agents, users, employees, and partners while driving security, efficiencies, and innovation. Learn why the world's leading brands trust Okta for authentication, authorization, and more at okta.com.
+Investor Contact:
+Dave Gennarelli
+investor@okta.com
+Media Contact:
+Eddie McGraw
+press@okta.com
+5
+OKTA, INC.
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(dollars in millions, shares in thousands, except per share data)
+(unaudited)
+Three Months Ended
+October 31, | Nine Months Ended
+October 31,
+2026 | 2025 | 2026 | 2025
+Revenue:
+Subscription | $819 | $724 | $2,362 | $2,108
+Professional services and other | 15 | 18 | 42 | 50
+Total revenue | 834 | 742 | 2,404 | 2,158
+Cost of revenue:
+Subscription(1)
+146 | 147 | 441 | 430
+Professional services and other(1)
+21 | 23 | 60 | 63
+Total cost of revenue | 167 | 170 | 501 | 493
+Gross profit | 667 | 572 | 1,903 | 1,665
+Operating expenses:
+Research and development(1)
+171 | 160 | 497 | 474
+Sales and marketing(1)
+295 | 271 | 846 | 754
+General and administrative(1)
+98 | 118 | 294 | 334
+Total operating expenses | 564 | 549 | 1,637 | 1,562
+Operating income
+103 | 23 | 266 | 103
+Interest expense | — | (1) | (1) | (3)
+Interest income and other, net | 19 | 28 | 61 | 85
+Interest and other, net | 19 | 27 | 60 | 82
+Income before provision for income taxes | 122 | 50 | 326 | 185
+Provision for income taxes | 1 | 7 | 15 | 13
+Net income
+$121 | $43 | $311 | $172
+Net income per share, basic
+$0.69 | $0.24 | $1.78 | $0.98
+Net income per share, diluted
+$0.67 | $0.24 | $1.74 | $0.96
+Weighted-average shares used to compute net income per share, basic
+174,936 | 176,524 | 175,110 | 175,399
+Weighted-average shares used to compute net income per share, diluted
+181,184 | 178,402 | 179,214 | 179,393
+(1) Amounts include stock-based compensation expense as follows:
+Three Months Ended
+October 31, | Nine Months Ended
+October 31,
+2026 | 2025 | 2026 | 2025
+Cost of subscription revenue | $12 | $19 | $43 | $57
+Cost of professional services and other | 3 | 3 | 6 | 8
+Research and development | 39 | 49 | 116 | 147
+Sales and marketing | 29 | 33 | 90 | 100
+General and administrative | 28 | 34 | 87 | 98
+Total stock-based compensation expense | $111 | $138 | $342 | $410
+6
+OKTA, INC.
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(dollars in millions)
+(unaudited)
+October 31, | January 31,
+2026
+2026
+Assets
+Current assets:
+Cash and cash equivalents | $536 | $858
+Short-term investments | 1,715 | 1,695
+Accounts receivable, net
+536 | 687
+Deferred commissions | 179 | 171
+Prepaid expenses and other current assets | 146 | 233
+Total current assets | 3,112 | 3,644
+Property and equipment, net | 31 | 38
+Operating lease right-of-use assets | 56 | 65
+Deferred commissions, noncurrent | 339 | 332
+Intangible assets, net | 124 | 91
+Goodwill | 5,578 | 5,487
+Other assets | 71 | 53
+Total assets | $9,311 | $9,710
+Liabilities and stockholders' equity
+Current liabilities:
+Accounts payable | $12 | $12
+Accrued expenses and other current liabilities | 111 | 104
+Accrued compensation | 188 | 213
+Convertible senior notes, net | — | 350
+Deferred revenue | 1,772 | 1,875
+Total current liabilities | 2,083 | 2,554
+Operating lease liabilities, noncurrent | 51 | 72
+Deferred revenue, noncurrent | 40 | 30
+Other liabilities, noncurrent | 63 | 55
+Total liabilities | 2,237 | 2,711
+Stockholders' equity:
+Preferred stock | — | —
+Class A common stock | — | —
+Class B common stock | — | —
+Additional paid-in capital | 9,332 | 9,553
+Accumulated other comprehensive income (loss) | (2) | 13
+Accumulated deficit | (2,256) | (2,567)
+Total stockholders' equity | 7,074 | 6,999
+Total liabilities and stockholders' equity | $9,311 | $9,710
+7
+OKTA, INC.
+SUMMARY OF CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+(dollars in millions)
+(unaudited)
+Nine Months Ended
+October 31,
+2026 | 2025
+Cash flows from operating activities:
+Net income | $311 | $172
+Adjustments to reconcile net income to net cash provided by operating activities:
+Stock-based compensation | 342 | 410
+Depreciation and amortization | 52 | 72
+Amortization of deferred commissions | 143 | 117
+Deferred income taxes | (3) | 7
+Other, net | 6 | 3
+Changes in operating assets and liabilities:
+Accounts receivable | 151 | 154
+Deferred commissions | (164) | (138)
+Prepaid expenses and other assets | 19 | 17
+Operating lease right-of-use assets | 15 | 14
+Accounts payable | 1 | (1)
+Accrued compensation | (27) | (38)
+Accrued expenses and other liabilities | 15 | (9)
+Operating lease liabilities | (25) | (22)
+Deferred revenue | (95) | (132)
+Net cash provided by operating activities | 741 | 626
+Cash flows from investing activities:
+Capitalized software | (15) | (8)
+Purchases of property and equipment | (3) | (7)
+Purchases of securities available-for-sale and other | (1,699) | (1,056)
+Proceeds from maturities and redemption of securities available-for-sale | 1,638 | 1,347
+Proceeds from sales of securities available-for-sale and other | 84 | 3
+Purchases of intangible assets | (2) | —
+Payments for business acquisitions, net of cash acquired | (136) | (56)
+Net cash provided by (used in) investing activities | (133) | 223
+Cash flows from financing activities:
+Payments upon maturity of convertible senior notes | (350) | (510)
+Taxes paid related to net share settlement of equity awards | (176) | (148)
+Proceeds from settlement of capped calls related to convertible senior notes | — | 2
+Repurchases of common stock | (432) | —
+Proceeds from stock option exercises
+12 | 11
+Proceeds from shares issued in connection with employee stock purchase plan | 24 | 23
+Net cash used in financing activities
+(922) | (622)
+Effects of changes in foreign currency exchange rates on cash, cash equivalents and restricted cash | (8) | 9
+Net increase (decrease) in cash, cash equivalents and restricted cash
+(322) | 236
+Cash, cash equivalents and restricted cash at beginning of period | 864 | 415
+Cash, cash equivalents and restricted cash at end of period | $542 | $651
+8
+OKTA, INC.
+Reconciliation of GAAP to Non-GAAP Data
+(dollars in millions, shares in thousands, except per share data)
+(unaudited)
+Non-GAAP Gross Profit and Non-GAAP Gross Margin
+We define non-GAAP gross profit and non-GAAP gross margin as GAAP gross profit and GAAP gross margin, adjusted for stock-based compensation expense included in cost of revenue, amortization of acquired intangibles and acquisition and integration-related expenses.
+Three Months Ended
+October 31, | Nine Months Ended
+October 31,
+2026 | 2025 | 2026 | 2025
+Gross profit | $667 | $572 | $1,903 | $1,665
+Add:
+Stock-based compensation expense included in cost of revenue | 15 | 22 | 49 | 65
+Amortization of acquired intangibles | 6 | 10 | 20 | 31
+Non-GAAP gross profit | $688 | $604 | $1,972 | $1,761
+Gross margin | 80% | 77% | 79% | 77%
+Non-GAAP gross margin | 82% | 81% | 82% | 82%
+Non-GAAP Operating Income and Non-GAAP Operating Margin
+We define non-GAAP operating income and non-GAAP operating margin as GAAP operating income and GAAP operating margin, adjusted for stock-based compensation expense, non-cash charitable contributions, amortization of acquired intangibles, acquisition and integration-related expenses, restructuring costs related to severance and termination benefits and lease impairments in connection with the closing of certain leased facilities and certain non-ordinary course legal settlements and related expenses.
+Three Months Ended
+October 31, | Nine Months Ended
+October 31,
+2026 | 2025 | 2026 | 2025
+Operating income
+$103 | $23 | $266 | $103
+Add:
+Stock-based compensation expense | 111 | 138 | 342 | 410
+Amortization of acquired intangibles | 8 | 16 | 29 | 50
+Acquisition and integration-related expenses | 1 | 1 | 3 | 1
+Non-GAAP operating income
+$223 | $178 | $640 | $564
+Operating margin | 12% | 3% | 11% | 5%
+Non-GAAP operating margin | 27% | 24% | 27% | 26%
+9
+Non-GAAP Net Income, Non-GAAP Net Margin and Non-GAAP Diluted Net Income Per Share
+We define non-GAAP net income and non-GAAP net margin as GAAP net income and GAAP net margin, adjusted for stock-based compensation expense, non-cash charitable contributions, amortization of acquired intangibles, acquisition and integration-related expenses, amortization of debt issuance costs, gain on early extinguishment of debt, restructuring costs related to severance and termination benefits and lease impairments in connection with the closing of certain leased facilities and certain non-ordinary course legal settlements and related expenses. In addition, we subtract an assumed provision for income taxes to calculate non-GAAP net income. Effective February 1, 2026, the beginning of our first quarter of fiscal 2027, we are using a fixed long-term projected non-GAAP tax rate of 21% in our computation of the non-GAAP income tax provision. Through fiscal 2026 we used a tax rate of 26%.
+We define non-GAAP diluted net income per share, as non-GAAP net income divided by GAAP weighted-average shares used to compute net income per share, basic, adjusted for the potentially dilutive effect of (i) employee equity incentive plans, excluding the impact of unrecognized stock-based compensation expense, and (ii) convertible senior notes outstanding. In addition, non-GAAP net income per share, diluted, includes the impact of our capped call agreements on convertible senior notes outstanding. The capped call agreements are intended to offset potential dilution to our Class A common stock upon any conversion or settlement of the convertible senior notes under certain circumstances. Accordingly, we did not record any adjustments for the potential impact of the convertible senior notes outstanding under the if-converted method.
+Three Months Ended
+October 31, | Nine Months Ended
+October 31,
+2026 | 2025 | 2026 | 2025
+Net income | $121 | $43 | $311 | $172
+Add:
+Stock-based compensation expense | 111 | 138 | 342 | 410
+Amortization of acquired intangibles | 8 | 16 | 29 | 50
+Acquisition and integration-related expenses | 1 | 1 | 3 | 1
+Amortization of debt issuance costs | — | — | — | 1
+Tax adjustment | (50) | (46) | (132) | (155)
+Non-GAAP net income | $191 | $152 | $553 | $479
+Net margin | 15% | 6% | 13% | 8%
+Non-GAAP net margin | 23% | 20% | 23% | 22%
+Weighted-average shares used to compute net income per share, basic | 174,936 | 176,524 | 175,110 | 175,399
+Non-GAAP weighted-average effect of potentially dilutive securities | 9,411 | 8,234 | 9,164 | 9,002
+Non-GAAP weighted-average shares used to compute non-GAAP net income per share, diluted | 184,347 | 184,758 | 184,274 | 184,401
+Net income per share, diluted | $0.67 | $0.24 | $1.74 | $0.96
+Non-GAAP net income per share, diluted | $1.04 | $0.82 | $3.00 | $2.60
+10
+OKTA, INC.
+Reconciliation of GAAP to Non-GAAP Financial Measures
+(dollars in millions)
+(unaudited)
+Free Cash Flow and Free Cash Flow Margin
+We define free cash flow, a non-GAAP financial measure, as net cash provided by operating activities, less cash used for purchases of property and equipment, net of sales proceeds, and capitalized software. Free cash flow margin is calculated as free cash flow divided by total revenue.
+Three Months Ended
+October 31, | Nine Months Ended
+October 31,
+2026 | 2025 | 2026 | 2025
+Net cash provided by operating activities | $230 | $218 | $741 | $626
+Less:
+Purchases of property and equipment | (1) | (4) | (3) | (7)
+Capitalized software | (4) | (3) | (15) | (8)
+Free cash flow | $225 | $211 | $723 | $611
+Net cash provided by (used in) investing activities | $(326) | $105 | $(133) | $223
+Net cash used in financing activities
+$(128) | $(555) | $(922) | $(622)
+Operating cash flow margin | 28% | 29% | 31% | 29%
+Free cash flow margin | 27% | 28% | 30% | 28%
+11
