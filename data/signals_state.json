@@ -1,5 +1,5 @@
 {
- "updated_bjt": "2026-12-02 19:13",
+ "updated_bjt": "2026-12-03 00:59",
  "signals": {
   "S1": {
    "status": "hold",
@@ -136,7 +136,7 @@
    "next_event": {
     "ticker": "SAIL",
     "date": "2026-12-08",
-    "days": 6,
+    "days": 5,
     "status": "已确认",
     "timing": "盘前",
     "period": "",
