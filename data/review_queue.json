@@ -367,6 +367,90 @@
     "S4 身份层计价迁移：Okta：计价是否出现按 agent / 按用量 / 消耗额度；SailPoint：AI 驱动 ARR 金额与占比"
    ],
    "created": "2026-12-02 19:13"
+  },
+  {
+   "id": "SAIL-FY27Q3",
+   "ticker": "SAIL",
+   "period": "FY27Q3",
+   "filed": "2026-12-08",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+   "raw_path": "raw/SAIL/FY27Q3_2026-12-08.txt",
+   "signals": [
+    "S4"
+   ],
+   "auto_metrics": {
+    "arr": {
+     "value": 1300.0,
+     "unit": "USD_M",
+     "qualifier": null
+    },
+    "arr_yoy": {
+     "value": 25.0,
+     "unit": "pct",
+     "qualifier": null
+    },
+    "saas_arr": {
+     "value": 916.0,
+     "unit": "USD_M",
+     "qualifier": null
+    },
+    "saas_arr_yoy": {
+     "value": 37.0,
+     "unit": "pct",
+     "qualifier": null
+    },
+    "revenue": {
+     "value": 329.0,
+     "unit": "USD_M",
+     "qualifier": null
+    },
+    "revenue_yoy": {
+     "value": 17.0,
+     "unit": "pct",
+     "qualifier": null
+    },
+    "ai_arr": {
+     "value": 120.0,
+     "unit": "USD_M",
+     "qualifier": ">"
+    },
+    "ai_arr_share": {
+     "value": 9.2308,
+     "unit": "pct",
+     "qualifier": ">"
+    }
+   },
+   "keyword_hits": [
+    {
+     "signal": "S4",
+     "pattern": "AI[- ]driven",
+     "snippet": "to 37% year-over-year, reaching $916 million, and net new SaaS ARR growth accelerated to 49% year-over-year •AI-driven ARR exceeded $120 million, surpassing our fiscal year-end target of $100 million AUSTIN, Texas--December 8, 2"
+    },
+    {
+     "signal": "S4",
+     "pattern": "non-human",
+     "snippet": "ty,” said Mark McClain, SailPoint CEO and Founder. “As AI-driven cyberattacks accelerate, we believe securing non-human identities has become a non-negotiable business imperative. This shift is driving a powerful tailwind for Sai"
+    },
+    {
+     "signal": "S4",
+     "pattern": "machine identit",
+     "snippet": "ntioned in nine Gartner research reports on a variety of topics, including AI governance, agent security, and machine identities. Financial Outlook For the fourth quarter and full year of fiscal 2027, SailPoint expects (in millions, ex"
+    },
+    {
+     "signal": "S4",
+     "pattern": "agent",
+     "snippet": "tity Security platform. Our ability to discover, govern and protect human and non-human identities across our Agentic and Human Fabrics, provides essential capabilities for enterprises to scale AI operations with confidence.”"
+    },
+    {
+     "signal": "S4",
+     "pattern": "\\bAI\\b[^.\\n]{0,40}ARR",
+     "snippet": "to 37% year-over-year, reaching $916 million, and net new SaaS ARR growth accelerated to 49% year-over-year •AI-driven ARR exceeded $120 million, surpassing our fiscal year-end target of $100 million AUSTIN, Texas--December 8, 2026—"
+    }
+   ],
+   "todo": [
+    "S4 身份层计价迁移：Okta：计价是否出现按 agent / 按用量 / 消耗额度；SailPoint：AI 驱动 ARR 金额与占比"
+   ],
+   "created": "2026-12-09 07:44"
   }
  ],
  "done": []

@@ -153,5 +153,35 @@
   "created": "2026-12-02 19:13",
   "sent": true,
   "sent_at": "2026-12-02 19:13"
+ },
+ {
+  "id": "earnings-SAIL-FY27Q3",
+  "type": "earnings",
+  "ticker": "SAIL",
+  "period": "FY27Q3",
+  "title": "SAIL FY27Q3 财报入库",
+  "lines": [
+   "总 ARR $13 亿；AI 驱动 ARR 超 $1.2 亿；AI 占比 超 9.2%"
+  ],
+  "signals": [
+   "S4"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+  "created": "2026-12-09 07:44",
+  "sent": true,
+  "sent_at": "2026-12-09 07:44"
+ },
+ {
+  "id": "signal-S4-2026-12-09-watch",
+  "type": "signal_change",
+  "signal": "S4",
+  "title": "S4 身份层计价迁移：维持 → 接近阈值",
+  "lines": [
+   "OKTA 未启用（FY27Q2）；SAIL 超 9.2%（FY27Q3）",
+   "Okta 启用按 agent / 用量计价：维持；SailPoint AI 驱动 ARR 占比超 10%：接近阈值"
+  ],
+  "created": "2026-12-09 07:44",
+  "sent": true,
+  "sent_at": "2026-12-09 07:44"
  }
 ]

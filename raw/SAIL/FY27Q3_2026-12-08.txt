@@ -1,0 +1,351 @@
+EX-99.1
+2
+sailpointinc-20261031x991x.htm
+EX-99.1
+Document
+Exhibit 99.1
+SailPoint Announces Fiscal Third Quarter 2027 Results
+•Total ARR increased 25% year-over-year, reaching $1.30 billion
+•SaaS ARR growth accelerated to 37% year-over-year, reaching $916 million, and net new SaaS ARR growth accelerated to 49% year-over-year
+•AI-driven ARR exceeded $120 million, surpassing our fiscal year-end target of $100 million
+AUSTIN, Texas--December 8, 2026—SailPoint, Inc. (Nasdaq: SAIL), a leader in enterprise identity security, today announced financial results for its fiscal third quarter ended October 31, 2026.
+“Our strong fiscal third-quarter performance highlighted by the acceleration of our SaaS ARR growth rate to 37% year-over-year shows identity security is a key pillar of AI security,” said Mark McClain, SailPoint CEO and Founder. “As AI-driven cyberattacks accelerate, we believe securing non-human identities has become a non-negotiable business imperative. This shift is driving a powerful tailwind for SailPoint’s Identity Security platform. Our ability to discover, govern and protect human and non-human identities across our Agentic and Human Fabrics, provides essential capabilities for enterprises to scale AI operations with confidence.”
+Fiscal Third Quarter 2027 Financial Highlights
+•Annual Recurring Revenue (ARR): Total ARR was $1.30 billion, an increase of 25% year-over-year. SaaS ARR was $916 million, an increase of 37% year-over-year.
+•Revenue: Total revenue was $329 million, an increase of 17% year-over-year. Subscription revenue was $313 million, an increase of 18% year-over-year.
+•Operating Income (Loss): GAAP operating loss was $(58) million, or (18)% of revenue, in fiscal Q3 2027, compared to $(42) million, or (15)% of revenue, in fiscal Q3 2026. Adjusted income from operations was $62 million, or 19% of revenue, in fiscal Q3 2027, compared to $56 million, or 20% of revenue, in fiscal Q3 2026.
+Recent Business Highlights
+•AI-driven ARR exceeded $120 million as of the end of fiscal Q3 2027.
+•Remaining performance obligation (RPO) grew 29% year-over-year to over $2 billion, and current RPO (cRPO) grew 26% year-over-year to $990 million.
+•Introduced SailPoint Autonomous Agents by debuting three classes of specialized AI agents that continuously enforce policy, right-size privileges, and protect systems without disrupting legitimate business automation.
+•Launched Autonomous Identity Security Posture Management (A-ISPM) to leverage live identity context within SailPoint Atlas, continuously uncovering critical exposures across all identity types and enabling real-time closed-loop remediation.
+•Expanded the SailPoint Agentic and Human Fabrics to map the entire AI agent surface area, enabling shadow AI discovery, runtime authorization, and instant “kill switch” controls, while simultaneously advancing human access governance with next-generation certifications and segmented identity data.
+•Enhanced Atlas capabilities and the Atlas Extensibility framework with new common services, SaaS plug-ins, and workflow enhancements.
+•Established Zero Standing Privilege for both humans and machines by introducing conditional Just-in-Time (JIT) provisioning and deep effective privilege visibility to replace always-on access for people, service accounts, and AI agents alike.
+•Enhanced the SailPoint Human Fabric with a high-capacity access certification engine, conversational access requests, and real-time proactive Separation of Duties (SoD) capabilities.
+•SailPoint was named a Leader in the IDC MarketScape: Worldwide Augmented Identity Security Solutions 2026 Vendor Assessment published in November.
+•SailPoint earned leadership status in every category of the KuppingerCole Leadership Compass for Identity Fabrics published in November.
+•During this past quarter, SailPoint was mentioned in nine Gartner research reports on a variety of topics, including AI governance, agent security, and machine identities.
+Financial Outlook
+For the fourth quarter and full year of fiscal 2027, SailPoint expects (in millions, except per share amounts and percentages):
+Q4’27 Guidance | FY’27 Guidance
+Total ARR (FX at transaction date - new method(1))
+$1,385 to $1,395 | $1,385 to $1,395
+Total ARR YoY growth % | 24% to 25% | 24% to 25%
+Total revenue | $350.5 to $354.5 | $1,268 to $1,272
+Total revenue YoY growth % | 19% to 20% | 18% to 19%
+Adjusted income from operations | $82.1 to $83.1 | $245 to $246
+Adjusted operating margin % | 23.2% to 23.7% | 19.3% to 19.4%
+Adjusted earnings per share (Adjusted EPS) | $0.10 to $0.11 | $0.32 to $0.33
+(1) Effective the fourth quarter of fiscal 2027, SailPoint is updating its methodology for calculating ARR to better normalize for foreign currency fluctuations. Currently, non-U.S. dollar ARR is calculated by applying the foreign exchange rate in effect on the last day of the applicable measurement period. Going forward, ARR will be calculated and reported using the foreign exchange rate in effect on the transaction date for each respective contract, applying a consistent rate over the contract’s duration. Beginning in the fourth quarter of fiscal 2027, SailPoint will report ARR under this updated transaction date methodology. ARR for the third quarter of fiscal 2027 presented in this press release is calculated under the prior methodology. A table reconciling historical ARR under both methodologies is available in our supplemental earnings presentation on our Investor Relations website.
+SailPoint also reiterates the following fiscal 2029 targets, which were discussed at SailPoint’s June 2026 Investor Day:
+•At least $2.1 billion of ARR
+•At least $800 million of AI-driven ARR
+•At least 22% adjusted operating margin
+•At least $400 million of free cash flow
+These statements regarding SailPoint’s expectations of its financial outlook are forward-looking, and actual results may differ materially. Refer to “Forward-Looking Statements” below for information on the factors that could cause SailPoint’s actual results to differ materially from these forward-looking statements.
+SailPoint has not reconciled its expectations as to adjusted income (loss) from operations, adjusted operating margin, adjusted EPS and free cash flow to their most directly comparable GAAP measures due to the high variability and difficulty in making accurate forecasts and projections of certain items that impact such GAAP measures. In particular, adjusted income (loss) from operations, adjusted operating margin, and adjusted EPS exclude stock-based compensation expense, which is affected by future hiring, turnover, and retention needs, as well as the future fair
+market value of our common stock, all of which are difficult to predict and subject to change. The actual amount of the excluded stock-based compensation expense will have a significant impact on SailPoint’s GAAP income (loss) from operations and GAAP net income (loss) per basic and diluted common share. SailPoint’s forward-looking adjusted income (loss) from operations, adjusted operating margin and adjusted EPS also exclude payroll taxes related to restricted stock units (RSUs), amortization of acquired intangibles as well as acquisition-related costs and severance of certain key executives, if applicable, all of which are also difficult to predict accurately. Similarly, SailPoint’s forward-looking cash flow from operating activities is difficult to accurately predict. Accordingly, reconciliations of our forward-looking adjusted income (loss) from operations, adjusted operating margin, adjusted EPS and free cash flow to their most directly comparable GAAP measures are not available without unreasonable effort.
+Investor Conference Call and Webcast
+SailPoint will host a conference call today at 8:30 a.m. Eastern Time to discuss the results and outlook. A live webcast of the conference call and a presentation regarding SailPoint’s fiscal third quarter 2027 financial results and outlook will be available on SailPoint’s website at https://investors.sailpoint.com.
+An audio replay of the conference call will be available on the investor relations website for one year.
+About SailPoint
+At SailPoint, we believe enterprise security must start with identity at the foundation. Today’s enterprise runs on a diverse workforce of not just human but also digital identities—and securing them all is critical. Through the lens of identity, SailPoint empowers organizations to seamlessly manage and secure access to applications and data at speed and scale. Our unified, intelligent, and extensible platform delivers identity-first security, helping enterprises defend against dynamic threats while driving productivity and transformation. Trusted by many of the world’s most complex organizations, SailPoint secures the modern enterprise.
+Non-GAAP Financial Measures
+In addition to our financial information presented in accordance with GAAP, we use certain non-GAAP financial measures to clarify and enhance our understanding of past performance, including the following:
+Adjusted income from operations, which we define as income (loss) from operations excluding equity-based compensation expense, payroll taxes related to awards that were accelerated upon the closing of our initial public offering (the IPO) and payroll taxes related to RSUs, amortization of acquired intangible assets which includes impairment charges, impairment of intangible assets, acquisition-related expenses (including fair value adjustments to acquisition-contingent consideration), benefit from amortization related to acquired contract acquisition costs, Thoma Bravo monitoring fees (which were annual service fees for consultation and advice related to corporate strategy, budgeting of future corporate investments, acquisition and divestiture strategies, and debt and equity financings pursuant to an advisory services agreement that was terminated upon the closing of the IPO), and restructuring expenses.
+Adjusted operating margin, which we define as adjusted income from operations divided by total revenue.
+Adjusted EPS (or non-GAAP net income (loss) available to common stockholders per diluted share), which we define as adjusted net income (loss) divided by the diluted weighted average shares outstanding, except that solely for the fiscal year ended January 31, 2026 (and all periods therein), we calculated adjusted EPS based on the number of diluted shares outstanding as of the end of such period rather than the diluted weighted average shares outstanding for such period. We believe that using such a denominator provides a more meaningful comparison with subsequent periods due to the IPO closing after the beginning of fiscal year 2026. We calculate adjusted net income (loss) as net income (loss) on a GAAP basis excluding equity-based compensation expense, payroll taxes related to awards that were accelerated upon the closing of the IPO (IPO-accelerated awards) and payroll taxes related to RSUs, amortization of acquired intangible assets which includes impairment charges, impairment of intangible assets, acquisition-related expenses (including fair value adjustments to acquisition-contingent consideration), Thoma
+Bravo monitoring fees, benefit from amortization related to acquired contract acquisition costs, and restructuring expenses, and adjusted for the income tax effects related to those adjustments. We currently apply a fixed projected tax rate of 24.5% when calculating or estimating adjusted net income for the fiscal year ending January 31, 2027 and all periods therein for consistency across interim reporting periods within such fiscal year. This rate may be adjusted during the year if significant events that have a material impact on the rate occur, such as significant changes in our geographic mix of revenue and expenses, tax law changes, and acquisitions.
+Adjusted gross profit, which we define as gross profit excluding equity-based compensation expense, payroll taxes related to IPO-accelerated awards and payroll taxes related to RSUs, amortization of acquired intangible assets which includes impairment charges, impairment of intangible assets, acquisition-related expenses and restructuring expenses.
+Adjusted gross profit margin, which we define as adjusted gross profit divided by total revenue.
+Adjusted subscription gross profit, which we define as subscription gross profit excluding equity-based compensation expense, payroll taxes related to IPO-accelerated awards and payroll taxes related to RSUs, amortization of acquired intangible assets which includes impairment charges, impairment of intangible assets, acquisition-related expenses and restructuring expenses.
+Adjusted subscription gross profit margin, which we define as adjusted subscription gross profit divided by subscription revenue.
+Free cash flow, which we define as net cash provided by (used in) operating activities, less cash used for purchases of property and equipment, and capitalized software development costs. We use free cash flow as a measure of financial progress in our business, as it balances operating results, cash management, and capital efficiency. We believe information regarding free cash flow provides investors and others with an important perspective on the cash available to make strategic acquisitions and investments, to fund ongoing operations, and to fund other capital expenditures. Free cash flow can be volatile and is sensitive to many factors, including changes in working capital and timing of capital expenditures. Working capital at any specific point in time is subject to many variables including the discretionary timing of expense payments and fluctuations in foreign exchange rates.
+Free cash flow margin, which we define as free cash flow divided by total revenue.
+Our non-GAAP financial measures exclude items that do not reflect our ongoing, core operating or business performance, such as equity-based compensation, payroll taxes related to IPO-accelerated awards and payroll taxes related to RSUs, amortization of acquired intangible assets, and acquisition-related expenses (including fair value adjustments to acquisition-contingent consideration). We believe these adjustments enable management and investors to compare our underlying business performance from period to period and provide investors with additional means to evaluate cost and expense trends. We also believe these adjustments enhance comparability of our financial performance against those of other technology companies. Accordingly, our management believes the presentation of our non-GAAP financial measures provides useful information to investors regarding our financial condition and results of operations. In addition, SailPoint’s management uses adjusted income (loss) from operations for budgeting and planning purposes, including with respect to its corporate bonus plan.
+Our non-GAAP financial measures are adjusted for the following factors, among others:
+Equity-based compensation expense. We believe that the exclusion of equity-based compensation expense is appropriate because it eliminates the impact of equity-based compensation costs that are based upon valuation methodologies and assumptions that vary over time, and the amount of the expense can vary significantly due to factors that are unrelated to our core operating performance and that can be outside of our control. Although we exclude equity-based compensation expense from our non-GAAP measures, equity-based compensation has been, and will continue to be, an important part of our compensation strategy and a significant component of our expenses and may increase in future periods.
+Payroll taxes related to IPO-accelerated awards and payroll taxes related to RSUs. We believe that the exclusion of payroll taxes related to IPO-accelerated awards is appropriate as the acceleration was a one-time, non-recurring event. We believe that the exclusion of payroll taxes related to RSUs is appropriate as they are dependent on SailPoint’s stock price and the vesting of such awards and therefore can vary significantly due to factors that are unrelated to our core operating performance and that can be outside of our control. Because the amount of such payroll taxes is highly variable due to factors outside of our control and is unrelated to our core operating performance, our management does not consider them when evaluating the performance of our business or making operating plans (for example, when considering the impact of equity award grants, we place a greater emphasis on overall stockholder dilution than the accounting charges associated with such grants). As with equity-based compensation expense, although we exclude payroll taxes related to RSUs from our non-GAAP measures, such payroll taxes are, and will continue to be, a component of our expenses and may increase in future periods. We note that, unlike equity-based compensation expense, payroll taxes are a cash expense.
+Amortization of acquired intangible assets and impairment of intangible assets. We exclude amortization charges for our acquisition-related intangible assets and impairment of intangible assets for purposes of calculating certain non-GAAP measures to eliminate the impact of these non-cash charges and provide for a more meaningful comparison between operating results from period to period as intangible assets are valued at the time of acquisition and are amortized over the useful life, which can be several years after the acquisition.
+Acquisition-related costs. We believe that the exclusion of acquisition-related expenses is appropriate as they represent items that management believes are not indicative of our ongoing operating performance. These expenses are primarily composed of legal, accounting, and professional fees incurred that are not capitalizable and that are included within general and administrative expenses. Acquisition-related expenses also include fair value adjustments to acquisition-contingent consideration, which are currently included within sales and marketing expenses.
+Restructuring expenses. We believe that the exclusion of restructuring expenses, which typically consist of employee severance costs and other exit costs, is appropriate as these costs represent charges that are not indicative of our ongoing operating performance. In addition, our management does not consider these charges when evaluating the performance of our business or when making ongoing operating plans.
+Amortization related to acquired contract acquisition costs. On August 16, 2022, our predecessor was acquired in an all-cash take-private transaction by Thoma Bravo (the Take-Private Transaction). In accordance with GAAP reporting requirements, we wrote off our contract acquisition costs at the time of the Take-Private Transaction. Therefore, GAAP commissions expenses related to contract acquisition costs after the Take-Private Transaction do not reflect the commissions expense that would have been reported if the contract acquisition costs had not been written off. Accordingly, we believe that presenting the approximate amount of acquisition-related commission expenses (so that the full amount of commission expenses is included) provides a more appropriate representation of commission expenses in a given period and, therefore, provides readers of our financial statements with a more consistent basis for comparison across accounting periods.
+SailPoint’s non-GAAP financial measures may not provide information that is directly comparable to that provided by other companies in our industry because they may calculate non-GAAP financial results differently. In addition, there are limitations in using non-GAAP financial measures because they are not prepared in accordance with GAAP and exclude expenses that may have a material impact on our reported financial results. The presentation of non-GAAP financial information is not meant to be considered in isolation or as a substitute for the directly comparable financial measures prepared in accordance with GAAP. SailPoint urges you to review the reconciliations of our non-GAAP financial measures to the comparable GAAP financial measures included below and not to rely on any single financial measure to evaluate our business.
+Definitions of Certain Key Business and Other Metrics
+Annual recurring revenue (ARR). We define ARR as the annualized value of SaaS, maintenance, term subscription, and other subscription contracts as of the measurement date. To the extent that we are actively negotiating a renewal or new agreement with a customer after the expiration of a contract, we continue to include
+that contract’s annualized value in ARR until the customer notifies us that it is not renewing its contract. We calculate ARR by dividing the active contract value by the number of days of the contract and then multiplying by 365. ARR should be viewed independently of revenue as ARR is an operating metric and is not intended to be combined with or to replace revenue. ARR is not a forecast of future revenue, which can be impacted by ASC 606 allocations, and ARR does not consider other sources of revenue that are not recurring in nature. ARR does not have a standardized meaning and is not necessarily comparable to similarly titled measures presented by other companies.
+SaaS annual recurring revenue (SaaS ARR). We define SaaS ARR as the annualized value of SaaS contracts as of the measurement date. To the extent that we are actively negotiating a renewal or new agreement with a customer after the expiration of a contract, we continue to include that contract’s annualized value in SaaS ARR until the customer notifies us that it is not renewing its contract. We calculate SaaS ARR by dividing the active SaaS contract value by the number of days of the contract and then multiplying by 365. SaaS ARR should be viewed independently of subscription revenue as SaaS ARR is an operating metric and is not intended to be combined with or to replace subscription revenue. SaaS ARR is not a forecast of future subscription revenue, which can be impacted by ASC 606 allocations and renewal rates, and does not consider other sources of revenue that are not recurring in nature. SaaS ARR does not have a standardized meaning and is not necessarily comparable to similarly titled measures presented by other companies.
+AI-driven annual recurring revenue (AI-driven ARR). We define AI-driven ARR (which was previously referred to as AI ARR at our June 2026 Investor Day) as total ARR from our AI solutions, including Agentic Suites, SailPoint Agentic Fabric (SAF), and Agentic add-on modules, as of the measurement date. To the extent that we are actively negotiating a renewal or new agreement with a customer after the expiration of a contract, we continue to include that contract’s annualized value in AI-driven ARR until the customer notifies us that it is not renewing its contract. We calculate AI-driven ARR by dividing the active AI solutions contract value by the number of days of the contract and then multiplying by 365. AI-driven ARR is an operating metric and is not intended to be combined with or to replace any revenue metrics. AI-driven ARR is not a forecast of future revenue from our AI solutions, which can be impacted by ASC 606 allocations and renewal rates, and does not consider other sources of revenue that are not recurring in nature. AI-driven ARR does not have a standardized meaning and is not necessarily comparable to similarly titled measures presented by other companies.
+Net new annual recurring revenue (net new ARR). We define net new ARR as the change in ARR from the end of the prior quarter for purposes of assessing quarterly achievement, and the change in ARR from the prior year for purposes of assessing annual achievement.
+Net new SaaS annual recurring revenue (net new SaaS ARR). We define net new SaaS ARR as the change in SaaS ARR from the end of the prior quarter for purposes of assessing quarterly achievement, and the change in SaaS ARR from the prior year for purposes of assessing annual achievement.
+Subscription revenue. The majority of our revenue relates to subscription revenue which consists of (i) fees for access to, and related support for, the SaaS offerings, (ii) fees for term subscriptions, (iii) fees for ongoing maintenance and support of perpetual license solutions, and (iv) other subscription services such as cloud managed services, and certain professional services. Term subscriptions include the term licenses and ongoing maintenance and support. Maintenance and support agreements consist of fees for providing software updates on a when and if available basis and for providing technical support for software products for a specified term.
+Subscription revenue, including support for term licenses, is recognized ratably over the term of the applicable agreement. Revenue related to term subscription performance obligations, excluding support for term subscriptions, is recognized upfront at the point in time when the customer has taken control of the software license.
+Remaining performance obligation (RPO). Our contracts with customers include amounts allocated to performance obligations that will be satisfied at a later date. These remaining performance obligations represent contract value that has not yet been recognized as revenue. RPO includes both invoices that have been issued to customers but have not been recognized as revenue and amounts that will be invoiced and recognized as revenue in future periods.
+Current remaining performance obligation (cRPO). Represents RPO that the Company expects to recognize as revenue over the next 12 months.
+Explanatory Note Regarding Our Corporate Conversion
+Prior to February 12, 2025, we were a Delaware limited partnership named SailPoint Parent, LP. On February 12, 2025, in connection with our IPO, SailPoint Parent, LP converted into a Delaware corporation pursuant to a statutory conversion (the Corporate Conversion) and changed its name to SailPoint, Inc. References to “SailPoint,” “we,” and “our” (i) for periods prior to the Corporate Conversion are to SailPoint Parent, LP and, where appropriate, its consolidated subsidiaries and (ii) for periods after the Corporate Conversion are to SailPoint, Inc. and, where appropriate, its consolidated subsidiaries.
+Forward-Looking Statements
+This press release and statements made during the above referenced conference call may contain “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding our strategy, future operations, financial position, prospects, plans and objectives of management, growth rate and our expectations regarding future revenue, operating income or loss, or earnings or loss per share. In some cases, you can identify forward-looking statements because they contain words such as “may,” “will,” “will be,” “will likely result,” “should,” “expects,” “plans,” “anticipates,” “could,” “would,” “foresees,” “intends,” “target,” “projects,” “contemplates,” “believes,” “estimates,” “predicts,” “potential,” “outlook,” or “continue” or the negative of these words or other similar terms or expressions. These forward-looking statements are not guarantees of future performance, but are based on management’s current expectations, assumptions, and beliefs concerning future developments and their potential effect on us, which are inherently subject to uncertainties, risks, and changes in circumstances that are difficult to predict. Our expectations expressed or implied in these forward-looking statements may not turn out to be correct. Our results could be materially different from our expectations because of various risks.
+Important factors, some of which are beyond our control, that could cause actual results to differ materially from our historical results or those expressed or implied by these forward-looking statements include the following: our ability to sustain historical growth rates; our ability to attract and retain customers; our ability to deepen our relationships with existing customers; the growth in the market for identity security solutions; our ability to maintain successful relationships with each of our partners; the length and unpredictable nature of our sales cycle; our ability to compete successfully against current and future competitors; our ability to successfully integrate acquired businesses and technologies and achieve the expected benefits of such acquisitions; the increasing complexity of our operations; our ability to maintain and enhance our brand or reputation as an industry leader and innovator; unfavorable conditions in our industry or the global economy; our estimated market opportunity and forecasts of our market and market growth may prove to be inaccurate; our ability to hire, train, and motivate our personnel; our ability to maintain our corporate culture; our ability to successfully introduce, use, and integrate artificial intelligence (AI) with our solutions; breaches in our security, cyber attacks, or other cyber risks; interruptions, outages, or other disruptions affecting the delivery of our SaaS solution or any of the third-party cloud-based systems that we use in our operations; our ability to adapt and respond to rapidly changing technology, industry standards, regulations, or customer needs, requirements, or preferences; real or perceived errors, failures, or disruptions in our platform or solutions; the ability of our platform and solutions to effectively interoperate with our customers’ existing or future IT infrastructures; and our ability to comply with our privacy policy or related legal or regulatory requirements. More information on these risks and other potential factors that could affect our financial results is included in our filings with the Securities and Exchange Commission, including in the “Risk Factors” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” sections of our Annual Report on Form 10-K for the year ended January 31, 2026 and subsequent Quarterly Reports on Form 10-Q and other filings. Moreover, we operate in a very competitive and rapidly changing environment. New risks and uncertainties emerge from time to time, and it is not possible for us to predict all risks and uncertainties that could have an impact on the forward-looking statements contained in this press release or made during the above referenced conference call. We cannot assure you that the results, events, and circumstances reflected in the forward-looking statements will be achieved or occur, and actual results, events, or circumstances could differ materially from those described in the forward-looking statements.
+Any forward-looking statement made in this press release or during the above referenced conference call speaks only as of the date as of which such statement is made, and, except as required by law, we undertake no obligation to update or revise publicly any forward-looking statements, whether because of new information, future events, or otherwise.
+Investor Relations Contact
+Scott Schmitz, SVP, IR
+ir@sailpoint.com
+Media Relations Contact
+Nicole Hockin, SVP, Corporate Marketing
+nicole.hockin@sailpoint.com
+SAILPOINT, INC.
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(In thousands, except per share amounts)
+(Unaudited)
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Revenue
+Subscription | $313,249 | $266,160 | $874,275 | $729,420
+Services and other | 15,305 | 15,782 | 43,234 | 47,349
+Total revenue | 328,554 | 281,942 | 917,509 | 776,769
+Cost of revenue
+Subscription | 87,349 | 76,773 | 251,672 | 222,707
+Services and other | 18,941 | 18,121 | 57,076 | 61,553
+Total cost of revenue | 106,290 | 94,894 | 308,748 | 284,260
+Gross profit | 222,264 | 187,048 | 608,761 | 492,509
+Operating expenses
+Research and development | 65,740 | 51,214 | 189,611 | 166,595
+Sales and marketing | 168,078 | 138,335 | 478,235 | 434,154
+General and administrative | 46,681 | 39,121 | 137,934 | 159,145
+Total operating expenses | 280,499 | 228,670 | 805,780 | 759,894
+Loss from operations | (58,235) | (41,622) | (197,019) | (267,385)
+Other income (expense), net
+Interest income | 2,798 | 2,523 | 9,237 | 8,085
+Interest expense | (263) | (282) | (792) | (24,364)
+Other income (expense), net | (1,040) | (1,427) | (5,347) | (3,328)
+Total other income (expense), net | 1,495 | 814 | 3,098 | (19,607)
+Loss before income taxes | (56,740) | (40,808) | (193,921) | (286,992)
+Income tax benefit | 6,742 | 4,833 | 18,889 | 53,153
+Net loss | $(49,998) | $(35,975) | $(175,032) | $(233,839)
+Class A yield | — | — | — | (23,786)
+Net loss attributable to common stockholders | (49,998) | (35,975) | (175,032) | (257,625)
+Net loss per share attributable to common stockholders, basic and diluted (1)
+$(0.09) | $(0.06) | $(0.31) | $(0.48)
+Weighted average common shares outstanding, basic and diluted (1)
+571,985 | 557,520 | 568,255 | 538,184
+________
+(1) Amounts for the period during February 2025 prior to the Corporate Conversion have been retrospectively adjusted to give effect to the Corporate Conversion. These amounts do not consider the shares of common stock sold in the Company’s IPO or the Class A Units considered preferred shares that were converted into common stock due to the Corporate Conversion.
+SAILPOINT, INC.
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(In thousands, except share and per share amounts)
+(Unaudited)
+October 31, 2026 | January 31, 2026
+Assets
+Current assets
+Cash and cash equivalents | $367,908 | $358,144
+Accounts receivable, net of allowance | 268,542 | 335,001
+Contract acquisition costs | 75,956 | 47,697
+Contract assets, net of allowance | 85,987 | 70,565
+Prepayments and other current assets | 47,313 | 39,288
+Total current assets | 845,706 | 850,695
+Property and equipment, net | 51,424 | 35,178
+Contract acquisition costs, non-current | 163,629 | 117,833
+Contract assets, non-current, net of allowance | 43,736 | 41,249
+Other non-current assets | 24,994 | 23,621
+Goodwill | 5,250,334 | 5,151,668
+Intangible assets, net | 1,244,911 | 1,377,317
+Total assets | $7,624,734 | $7,597,561
+Liabilities and stockholders' equity
+Current liabilities
+Accounts payable | $12,696 | $5,824
+Accrued expenses and other liabilities | 127,061 | 121,464
+Deferred revenue | 505,801 | 516,007
+Total current liabilities | 645,558 | 643,295
+Deferred tax liabilities, non-current | 19,294 | 56,112
+Other long-term liabilities | 38,765 | 12,732
+Deferred revenue, non-current | 30,382 | 39,191
+Total liabilities | 733,999 | 751,330
+Commitments and contingencies
+Stockholders' equity
+Preferred stock | — | —
+Common stock | 57 | 56
+Additional paid in capital | 7,316,509 | 7,096,974
+Accumulated deficit | (425,831) | (250,799)
+Total stockholders' equity
+6,890,735 | 6,846,231
+Total liabilities and stockholders' equity
+$7,624,734 | $7,597,561
+SAILPOINT, INC.
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+(In thousands)
+(Unaudited)
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Cash flows from operating activities
+Net loss | $(49,998) | $(35,975) | $(175,032) | $(233,839)
+Adjustments to reconcile net loss to net cash provided by operating activities:
+Depreciation and amortization expense | 54,948 | 52,792 | 161,684 | 157,323
+Amortization and write-off of debt issuance costs | 135 | 135 | 407 | 17,255
+Amortization of contract acquisition costs | 18,320 | 10,308 | 46,918 | 27,792
+Adjustments to contingent consideration
+— | — | — | 1,609
+Provision for credit losses | 1,686 | 505 | 4,107 | 4,851
+Equity-based compensation expense, net of amounts capitalized | 69,762 | 48,948 | 207,188 | 203,009
+Deferred taxes | (15,172) | (8,674) | (37,620) | (67,582)
+Other | 23 | (1) | 80 | (1)
+Net changes in operating assets and liabilities, net of acquisitions
+Accounts receivable | 5,715 | (12,471) | 63,182 | 33,804
+Contract acquisition costs | (54,829) | (19,113) | (120,973) | (45,736)
+Contract assets | (10,393) | (19,572) | (18,335) | (33,251)
+Prepayments and other current assets | 4,422 | 8,226 | (10,888) | (13,015)
+Other non-current assets | 481 | 63 | 99 | 531
+Operating leases, net | 228 | (13) | 161 | 301
+Accounts payable | (719) | 712 | 6,872 | 705
+Accrued expenses and other liabilities | 37,944 | 16,822 | 29,752 | (58,089)
+Deferred revenue | (8,751) | 10,886 | (20,596) | 11,049
+Net cash provided by operating activities | 53,802 | 53,578 | 137,006 | 6,716
+Cash flows from investing activities
+Purchase of property and equipment | (3,167) | (1,033) | (6,070) | (4,186)
+Proceeds from sale of property and equipment | — | 2 | — | 2
+Capitalized software development costs | (3,833) | (3,499) | (14,205) | (8,230)
+Payments for asset acquisition | — | (16,248) | — | (16,248)
+Business acquisitions, net of cash acquired | — | — | (118,225) | —
+Net cash used in investing activities | (7,000) | (20,778) | (138,500) | (28,662)
+Cash flows from financing activities
+Proceeds from Employee Stock Purchase Plan | 8,397 | — | 8,397 | —
+Proceeds from IPO, net of underwriting discounts and commissions | — | — | — | 1,259,681
+Repayment of Term Loans | — | — | — | (1,040,000)
+Payment of debt issuance costs | — | — | — | (2,716)
+Payments of deferred offering costs, net | — | — | — | (8,618)
+Payments related to holdback and contingent consideration
+— | (5,700) | — | (6,375)
+Net cash provided by (used in) financing activities | 8,397 | (5,700) | 8,397 | 201,972
+Net change in cash, cash equivalents and restricted cash | 55,199 | 27,100 | 6,903 | 180,026
+Cash, cash equivalents and restricted cash, beginning of period | 313,090 | 277,316 | 361,386 | 124,390
+Cash, cash equivalents and restricted cash, end of period | $368,289 | $304,416 | $368,289 | $304,416
+Reconciliation of cash, cash equivalents and restricted cash from the condensed consolidated balance sheets to the condensed consolidated statements of cash flows:
+Cash and cash equivalents | $367,908 | $298,114 | $367,908 | $298,114
+Restricted cash within prepayments and other current assets | 381 | 6,302 | 381 | 6,302
+Total cash, cash equivalents, and restricted cash in the consolidated statements of cash flows | $368,289 | $304,416 | $368,289 | $304,416
+SAILPOINT, INC.
+SUPPLEMENTAL SCHEDULES
+(Amounts in thousands, except percentages)
+(Unaudited)
+Three Months Ended October 31,
+2026 | 2025 | % Change
+Revenue
+Subscription
+SaaS | $209,396 | $155,961 | 34%
+Maintenance and support | 34,072 | 37,964 | (10)%
+Term subscriptions | 59,493 | 65,106 | (9)%
+Other subscription services | 10,288 | 7,129 | 44%
+Total subscription | 313,249 | 266,160 | 18%
+Services and other | 15,305 | 15,782 | (3)%
+Total revenue | $328,554 | $281,942 | 17%
+Nine Months Ended October 31,
+2026 | 2025 | % Change
+Revenue
+Subscription
+SaaS | $581,747 | $432,534 | 34%
+Maintenance and support
+104,103 | 113,824 | (9)%
+Term subscriptions | 159,605 | 163,266 | (2)%
+Other subscription services | 28,820 | 19,796 | 46%
+Total subscription | 874,275 | 729,420 | 20%
+Services and other | 43,234 | 47,349 | (9)%
+Total revenue | $917,509 | $776,769 | 18%
+SAILPOINT, INC.
+RECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES
+(Amounts in thousands, except percentages and per share amounts)
+(Unaudited)
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP gross profit | $222,264 | $187,048 | $608,761 | $492,509
+GAAP gross profit margin | 67.6% | 66.3% | 66.3% | 63.4%
+Equity-based compensation expense | 5,686 | 5,438 | 17,918 | 29,642
+Payroll taxes for IPO-accelerated awards and RSUs
+247 | 279 | 723 | 913
+Amortization of acquired intangible assets | 27,650 | 26,860 | 81,495 | 79,242
+Restructuring expense | — | — | 758 | —
+Adjusted gross profit | $255,847 | $219,625 | $709,655 | $602,306
+Adjusted gross profit margin | 77.9% | 77.9% | 77.3% | 77.5%
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP subscription gross profit | $225,900 | $189,387 | $622,603 | $506,713
+GAAP subscription gross profit margin | 72.1% | 71.2% | 71.2% | 69.5%
+Equity-based compensation expense | 4,030 | 3,163 | 12,756 | 16,358
+Payroll taxes for IPO-accelerated awards and RSUs | 155 | 183 | 438 | 514
+Amortization of acquired intangible assets | 27,644 | 26,860 | 81,489 | 79,240
+Restructuring expense | — | — | 520 | —
+Adjusted subscription gross profit | $257,729 | $219,593 | $717,806 | $602,825
+Adjusted subscription gross profit margin | 82.3% | 82.5% | 82.1% | 82.6%
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP loss from operations | $(58,235) | $(41,622) | $(197,019) | $(267,385)
+GAAP loss from operations margin | (17.7)% | (14.8)% | (21.5)% | (34.4)%
+Equity-based compensation expense | 69,762 | 49,010 | 207,204 | 257,888
+Payroll taxes for IPO-accelerated awards and RSUs | 1,722 | 2,588 | 5,052 | 5,985
+Amortization of acquired intangible assets | 51,812 | 50,752 | 153,606 | 150,877
+Restructuring expense | (56) | — | 2,459 | —
+Amortization of acquired contract acquisition costs | (2,765) | (4,935) | (10,140) | (16,143)
+Acquisition-related expenses and Thoma Bravo monitoring fees
+4 | — | 1,711 | 2,192
+Adjusted income from operations
+$62,244 | $55,793 | $162,873 | $133,414
+Adjusted operating margin | 18.9% | 19.8% | 17.8% | 17.2%
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP research and development expense | $65,740 | $51,214 | $189,611 | $166,595
+Equity-based compensation expense | (17,208) | (8,237) | (48,505) | (43,589)
+Payroll taxes for IPO-accelerated awards and RSUs | (388) | (466) | (1,345) | (1,152)
+Amortization of acquired intangible assets | (137) | (95) | (411) | (285)
+Restructuring expense | — | — | (768) | —
+Adjusted research and development expense | $48,007 | $42,416 | $138,582 | $121,569
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP sales and marketing expense | $168,078 | $138,335 | $478,235 | $434,154
+Equity-based compensation expense | (22,724) | (15,689) | (68,137) | (87,395)
+Payroll taxes for IPO-accelerated awards and RSUs | (675) | (994) | (1,911) | (2,678)
+Amortization of acquired intangible assets | (24,025) | (23,797) | (71,700) | (71,350)
+Restructuring expense | 56 | — | (540) | —
+Amortization of acquired contract acquisition costs | 2,765 | 4,935 | 10,140 | 16,143
+Acquisition-related expenses | — | — | — | (1,609)
+Adjusted sales and marketing expense | $123,475 | $102,790 | $346,087 | $287,265
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP general and administrative expense | $46,681 | $39,121 | $137,934 | $159,145
+Equity-based compensation expense | (24,144) | (19,646) | (72,644) | (97,262)
+Payroll taxes for IPO-accelerated awards and RSUs | (412) | (849) | (1,073) | (1,242)
+Restructuring expense | — | — | (393) | —
+Acquisition-related expenses and Thoma Bravo monitoring fees | (4) | — | (1,711) | (581)
+Adjusted general and administrative expense | $22,121 | $18,626 | $62,113 | $60,060
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026
+2025(1)
+GAAP net cash provided by operating activities | $53,802 | $53,578 | $137,006 | $6,716
+Less: Purchase of property and equipment | (3,167) | (1,033) | (6,070) | (4,186)
+Less: Capitalized software development costs
+(3,833) | (3,499) | (14,205) | (8,230)
+Free cash flow
+$46,802 | $49,046 | $116,731 | $(5,700)
+GAAP net cash provided by operating activities margin | 16.4% | 19.0% | 14.9% | 0.9%
+Free cash flow margin
+14.2% | 17.4% | 12.7% | (0.7)%
+_________
+(1) Free cash flow for the nine months ended October 31, 2025 includes $78 million of cash paid to settle equity-related awards, cash awards and their associated payroll taxes upon the closing of our IPO, $37 million in cash paid for interest expense, and $9 million of cash paid for fees under our advisory services agreement with Thoma Bravo, which was terminated upon the closing of our IPO.
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP net loss | $(49,998) | $(35,975) | $(175,032) | $(233,839)
+Equity-based compensation expense | 69,762 | 49,010 | 207,204 | 257,888
+Payroll taxes for IPO-accelerated awards and RSUs | 1,722 | 2,588 | 5,052 | 5,985
+Amortization of acquired intangible assets | 51,812 | 50,752 | 153,606 | 150,877
+Restructuring expense | (56) | — | 2,459 | —
+Amortization of acquired contract acquisition costs | (2,765) | (4,935) | (10,140) | (16,143)
+Acquisition-related expenses and Thoma Bravo monitoring fees | 4 | — | 1,711 | 2,192
+Tax effect of adjustments
+(22,358) | (18,702) | (59,552) | (81,036)
+Adjusted net income | $48,123 | $42,738 | $125,308 | $85,924
+GAAP net loss per share, basic and diluted (1)
+$(0.09) | $(0.06) | $(0.31) | $(0.48)
+Adjusted EPS, diluted | $0.08 | $0.08 | $0.22 | $0.15
+Weighted average shares used in computing GAAP net loss per share, basic and diluted | 571,985 | 557,520 | 568,255 | 538,184
+Shares used in computing adjusted EPS, diluted | 577,907 | 561,611 | 570,666 | 561,345
+_________
+(1) Includes the impact of the Class A yield for the nine months ended October 31, 2025.

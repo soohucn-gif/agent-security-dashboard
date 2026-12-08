@@ -5558,6 +5558,83 @@
    "accession": "0002030781-25-000005",
    "source_url": "https://www.sec.gov/Archives/edgar/data/2030781/000203078125000005/spparent-20250131x991xpres.htm",
    "form": "8-K"
+  },
+  "FY27Q3": {
+   "metrics": {
+    "arr": {
+     "value": 1300.0,
+     "unit": "USD_M",
+     "quote": "•Annual Recurring Revenue (ARR): Total ARR was $1.30 billion, an increase of 25% year-over-year. SaaS ARR was $916 million, an increase of 37% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "arr_yoy": {
+     "value": 25.0,
+     "unit": "pct",
+     "quote": "•Annual Recurring Revenue (ARR): Total ARR was $1.30 billion, an increase of 25% year-over-year. SaaS ARR was $916 million, an increase of 37% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "saas_arr": {
+     "value": 916.0,
+     "unit": "USD_M",
+     "quote": "•Annual Recurring Revenue (ARR): Total ARR was $1.30 billion, an increase of 25% year-over-year. SaaS ARR was $916 million, an increase of 37% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "saas_arr_yoy": {
+     "value": 37.0,
+     "unit": "pct",
+     "quote": "•Annual Recurring Revenue (ARR): Total ARR was $1.30 billion, an increase of 25% year-over-year. SaaS ARR was $916 million, an increase of 37% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "revenue": {
+     "value": 329.0,
+     "unit": "USD_M",
+     "quote": "•Revenue: Total revenue was $329 million, an increase of 17% year-over-year. Subscription revenue was $313 million, an increase of 18% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "revenue_yoy": {
+     "value": 17.0,
+     "unit": "pct",
+     "quote": "•Revenue: Total revenue was $329 million, an increase of 17% year-over-year. Subscription revenue was $313 million, an increase of 18% year-over-year.",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "ai_arr": {
+     "value": 120.0,
+     "unit": "USD_M",
+     "quote": "•AI-driven ARR exceeded $120 million, surpassing our fiscal year-end target of $100 million",
+     "qualifier": ">",
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    },
+    "ai_arr_share": {
+     "value": 9.2308,
+     "unit": "pct",
+     "quote": "AI 驱动 ARR ÷ 总 ARR（现算）",
+     "qualifier": ">",
+     "level": true,
+     "method": "auto",
+     "source": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+     "updated": "2026-12-09"
+    }
+   },
+   "notes": [],
+   "period_end": "2026-10-31",
+   "filed": "2026-12-08",
+   "accession": "0001628280-26-077803",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+   "form": "8-K"
   }
  },
  "ZS": {
@@ -5938,7 +6015,7 @@
   }
  },
  "_meta": {
-  "updated_bjt": "2026-12-08 16:26",
+  "updated_bjt": "2026-12-09 07:44",
   "note": "method：auto=新闻稿正则，routine=云端分析员，manual=人工核对；call=true 为电话会口径（第三方转录）"
  }
 }

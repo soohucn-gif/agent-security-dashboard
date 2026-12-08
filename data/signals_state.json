@@ -1,5 +1,5 @@
 {
- "updated_bjt": "2026-12-08 16:26",
+ "updated_bjt": "2026-12-09 07:44",
  "signals": {
   "S1": {
    "status": "hold",
@@ -101,9 +101,9 @@
    "since": "2026-09-26"
   },
   "S4": {
-   "status": "hold",
-   "reading": "OKTA 未启用（FY27Q2）；SAIL 超 5.7%（FY27Q2）",
-   "reason": "Okta 启用按 agent / 用量计价：维持；SailPoint AI 驱动 ARR 占比超 10%：维持",
+   "status": "watch",
+   "reading": "OKTA 未启用（FY27Q2）；SAIL 超 9.2%（FY27Q3）",
+   "reason": "Okta 启用按 agent / 用量计价：维持；SailPoint AI 驱动 ARR 占比超 10%：接近阈值",
    "parts": [
     {
      "label": "Okta 启用按 agent / 用量计价",
@@ -121,28 +121,25 @@
     {
      "label": "SailPoint AI 驱动 ARR 占比超 10%",
      "ticker": "SAIL",
-     "reading": "超 5.7%（FY27Q2）",
-     "status": "hold",
+     "reading": "超 9.2%（FY27Q3）",
+     "status": "watch",
      "series": [
       [
        "FY27Q2",
        5.69,
        ">"
+      ],
+      [
+       "FY27Q3",
+       9.23,
+       ">"
       ]
      ]
     }
    ],
-   "label": "维持",
-   "next_event": {
-    "ticker": "SAIL",
-    "date": "2026-12-08",
-    "days": 0,
-    "status": "已确认",
-    "timing": "盘前",
-    "period": "",
-    "src": "cal"
-   },
-   "since": "2026-09-26"
+   "label": "接近阈值",
+   "next_event": null,
+   "since": "2026-12-09"
   },
   "S5": {
    "status": "hold",
@@ -317,7 +314,8 @@
   }
  },
  "summary": {
-  "hold": 8
+  "hold": 7,
+  "watch": 1
  },
  "thesis": {
   "ranking": "PANW ＞ AKAM ≈ FTNT ＞ CHKP",
