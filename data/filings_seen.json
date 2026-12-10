@@ -401,6 +401,11 @@
    "status": "processed",
    "label": "2026Q3",
    "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326004953/zk2636310.htm"
+  },
+  "0001178913-26-005619": {
+   "filed": "2026-12-09",
+   "form": "6-K",
+   "status": "not_earnings"
   }
  },
  "NET": {
