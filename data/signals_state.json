@@ -1,5 +1,5 @@
 {
- "updated_bjt": "2026-12-11 20:12",
+ "updated_bjt": "2026-12-12 14:04",
  "signals": {
   "S1": {
    "status": "hold",
@@ -240,7 +240,7 @@
    "next_event": {
     "ticker": "FTNT",
     "date": "2027-02-04",
-    "days": 55,
+    "days": 54,
     "status": "预估",
     "timing": "",
     "period": "",
