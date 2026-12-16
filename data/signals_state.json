@@ -1,5 +1,5 @@
 {
- "updated_bjt": "2026-12-16 18:16",
+ "updated_bjt": "2026-12-17 05:21",
  "signals": {
   "S1": {
    "status": "hold",
@@ -97,7 +97,15 @@
    "reason": "最新一期新闻稿与电话会都没有给出成交额或收入",
    "series": [],
    "label": "维持",
-   "next_event": null,
+   "next_event": {
+    "ticker": "NET",
+    "date": "2027-02-09",
+    "days": 54,
+    "status": "预估",
+    "timing": "",
+    "period": "",
+    "src": "cal"
+   },
    "since": "2026-09-26"
   },
   "S4": {
@@ -240,7 +248,7 @@
    "next_event": {
     "ticker": "FTNT",
     "date": "2027-02-04",
-    "days": 50,
+    "days": 49,
     "status": "预估",
     "timing": "",
     "period": "",

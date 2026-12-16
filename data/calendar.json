@@ -21,7 +21,7 @@
   "timing": "",
   "source": "Nasdaq/Zacks",
   "raw": "Earnings announcement* for FTNT: Feb 4, 2027",
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-17"
  },
  "CHKP": {
   "date": "2026-11-02",
@@ -32,12 +32,12 @@
   "fetched": "2026-10-31"
  },
  "NET": {
-  "date": "2026-11-05",
-  "status": "已确认",
-  "timing": "盘后",
+  "date": "2027-02-09",
+  "status": "预估",
+  "timing": "",
   "source": "Nasdaq/Zacks",
-  "raw": "Earnings announcement* for NET: Nov 05, 2026",
-  "fetched": "2026-11-05"
+  "raw": "Earnings announcement* for NET: Feb 9, 2027",
+  "fetched": "2026-12-17"
  },
  "ZS": {
   "date": "2026-12-02",
